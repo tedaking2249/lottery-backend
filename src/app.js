@@ -105,3 +105,5 @@ app.use((err, req, res, next) => {
   console.error(err.message);
   fail(res, 503, 'The service is unavailable. No result was confirmed.');
 });
+
+export default app;
